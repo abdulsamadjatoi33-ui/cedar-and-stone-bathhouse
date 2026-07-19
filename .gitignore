@@ -1,0 +1,10 @@
+# local QA artifacts
+.screenshots/
+
+# netlify local state
+.netlify/
+
+# logs and OS files
+*.log
+.DS_Store
+Thumbs.db
